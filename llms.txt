@@ -1,10 +1,10 @@
 # Casd Vilanova
 
-> Centre de salut a Carrer de Sant Josep, 26, Vilanova i la Geltrú. Casd Vilanova, amb atenció directa i telèfon de contacte.
+> Centre de salut a Carrer de Sant Josep, 26, , Vilanova i la Geltrú. Casd Vilanova, amb atenció directa i telèfon de contacte.
 
 Centre de salut · Vilanova i la Geltrú.
 
-Casd Vilanova és centre de salut a Carrer de Sant Josep, 26, a Vilanova i la Geltrú.
+Casd Vilanova és centre de salut a Carrer de Sant Josep, 26, , a Vilanova i la Geltrú.
 El que es fa aquí es fa amb qui ho necessita al davant: s'escolta què cal, es diu què es pot fer i es treballa amb el temps que necessita cada cas.
 
 ## Què s'hi fa
@@ -47,11 +47,11 @@ Trucar, explicar què cal i acordar quan es fa.
 
 ## Languages
 
-- [Català](https://casdvilanova.vilanovailageltru.info/) — default
-- [Español](https://casdvilanova.vilanovailageltru.info/es/)
-- [English](https://casdvilanova.vilanovailageltru.info/en/)
+- [Català](https://casd-vilanova.vilanovailageltru.info/) — default
+- [Español](https://casd-vilanova.vilanovailageltru.info/es/)
+- [English](https://casd-vilanova.vilanovailageltru.info/en/)
 
 ## Canonical
 
-- Home: https://casdvilanova.vilanovailageltru.info
-- Sitemap: https://casdvilanova.vilanovailageltru.info/sitemap.xml
+- Home: https://casd-vilanova.vilanovailageltru.info
+- Sitemap: https://casd-vilanova.vilanovailageltru.info/sitemap.xml

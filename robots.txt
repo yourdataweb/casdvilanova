@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://casdvilanova.vilanovailageltru.info/sitemap.xml
+Sitemap: https://casd-vilanova.vilanovailageltru.info/sitemap.xml
