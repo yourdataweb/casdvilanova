@@ -110,7 +110,9 @@
         <li><a class="nav__link" href="#salo">{{t.nav.s1}}</a></li>
         <li><a class="nav__link" href="#serveis">{{t.nav.s2}}</a></li>
         <li><a class="nav__link" href="#visita">{{t.nav.s3}}</a></li>
+        {{#if t.aside}}
         <li><a class="nav__link" href="#cura">{{t.nav.s4}}</a></li>
+        {{/if}}
         <li><a class="nav__link" href="#opinions">{{t.nav.s5}}</a></li>
       </ul>
     </nav>
@@ -264,6 +266,7 @@
     </div>
   </section>
 
+  {{#if t.aside}}
   <section class="section section--deep salon__aside" id="cura" aria-labelledby="cura-title">
     <div class="wrap">
       <div class="salon__asideGrid">
@@ -285,6 +288,7 @@
       </div>
     </div>
   </section>
+  {{/if}}
 
   <section class="section" id="opinions" aria-labelledby="opinions-title">
     <div class="wrap">
